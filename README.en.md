@@ -53,12 +53,12 @@ The list below updates itself automatically.
 <!-- auto:proyectos -->
 | Project | Description | Language | License | ⭐ | 🍴 | Updated (YYYY-MM-DD) |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| [ChuspaDB](https://github.com/sis-inf/ChuspaDB) | Gestor de base de datos | Java | MIT | 4 | 73 | 2026-11-13 |
-| [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Librería de métodos numéricos | JavaScript | MIT | 2 | 72 | 2026-11-13 |
-| [ChuspaPulse](https://github.com/sis-inf/ChuspaPulse) | Monitor de infraestructura ligero | C++ | MIT | 4 | 86 | 2026-11-13 |
-| [ChuspaSocial](https://github.com/sis-inf/ChuspaSocial) | Plugin de Moodle que integra funcionalidades de red social (muros, perfiles, etc.) y un marketplace para la compra, venta y subasta de libros. | PHP | GPL-3.0 | 2 | 60 | 2026-11-13 |
-| [ChuspaCalc](https://github.com/sis-inf/ChuspaCalc) | Suite de herramientas para ingeniería | Python | MIT | 4 | 91 | 2026-11-12 |
-| [ChuspaOlimpiada](https://github.com/sis-inf/ChuspaOlimpiada) | Gestión de Inscripciones para Olimpiada Científica de la FNI | — | MIT | 0 | 24 | 2026-11-11 |
+| [ChuspaDB](https://github.com/sis-inf/ChuspaDB) | Database management system | Java | MIT | 4 | 73 | 2026-11-13 |
+| [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Numerical methods library | JavaScript | MIT | 2 | 72 | 2026-11-13 |
+| [ChuspaPulse](https://github.com/sis-inf/ChuspaPulse) | Lightweight infrastructure monitoring tool | C++ | MIT | 4 | 86 | 2026-11-13 |
+| [ChuspaSocial](https://github.com/sis-inf/ChuspaSocial) | Moodle plugin that integrates social networking features (walls, profiles, etc.) and a marketplace for buying, selling, and auctioning books. | PHP | GPL-3.0 | 2 | 60 | 2026-11-13 |
+| [ChuspaCalc](https://github.com/sis-inf/ChuspaCalc) | Suite of engineering tools | Python | MIT | 4 | 91 | 2026-11-12 |
+| [ChuspaOlimpiada](https://github.com/sis-inf/ChuspaOlimpiada) | Registration management for the FNI Scientific Olympiad | — | MIT | 0 | 24 | 2026-11-11 |
 <!-- /auto:proyectos -->
 <!-- /seccion:proyectos -->
 
@@ -248,7 +248,7 @@ We welcome contributions from students, faculty, and anyone interested in improv
 <!-- auto:primeras-issues -->
 There is **1** open first issue for new contributors:
 
-- [Listar las funcionalides del proyecto](https://github.com/sis-inf/ChuspaOlimpiada/issues/34) in `sis-inf/ChuspaOlimpiada`
+- [List the project's features](https://github.com/sis-inf/ChuspaOlimpiada/issues/34) in `sis-inf/ChuspaOlimpiada`
 
 [See all first issues](https://github.com/search?q=user%3Asis-inf+label%3A%22good+first+issue%22+state%3Aopen&type=issues)
 
