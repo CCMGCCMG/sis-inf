@@ -1,4 +1,3 @@
-cat > data/schemas/metricas_institucionales.schema.json <<'EOF'
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/sis-inf/sis-inf/blob/dev/data/schemas/metricas_institucionales.schema.json",
@@ -166,4 +165,3 @@ cat > data/schemas/metricas_institucionales.schema.json <<'EOF'
     }
   ]
 }
-EOF
