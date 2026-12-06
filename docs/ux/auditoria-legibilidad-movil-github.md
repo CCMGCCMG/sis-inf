@@ -163,6 +163,68 @@ La evaluación se basa en la estructura Markdown y HTML existente y en el compor
 - Evaluar una lista Markdown como alternativa para dispositivos móviles.
 - Mantener los atributos `alt` de las imágenes.
 
+### 3.8. Cómo participar / Get involved
+
+**Elementos encontrados en ambas versiones:**
+- Título de sección.
+- Párrafo introductorio con enlaces a las incidencias `good first issue` y a la guía de contribución.
+- Bloque de primeras incidencias con una lista y enlaces.
+- Enlace para consultar todas las primeras incidencias.
+
+**Evaluación:**
+- En escritorio, los párrafos y enlaces se distribuyen con suficiente espacio.
+- En móvil, los párrafos se adaptan al ancho disponible.
+- Los enlaces largos pueden ocupar varias líneas, pero no deberían exigir un ancho fijo.
+- La lista de incidencias mantiene una estructura vertical y resulta adecuada para pantallas estrechas.
+
+**Riesgos:** bajos.
+
+**Mejoras propuestas:**
+- Mantener los enlaces descriptivos.
+- Evitar cadenas de texto o enlaces innecesariamente largos.
+- Conservar la lista Markdown para presentar las incidencias.
+
+### 3.9. Contacto / Contact
+
+**Elementos encontrados en ambas versiones:**
+- Título de sección.
+- Párrafo introductorio.
+- Lista de cuatro elementos: sitio web, Facebook, teléfono y ubicación.
+
+**Evaluación:**
+- En escritorio, la lista se presenta de forma ordenada.
+- En móvil, los elementos se distribuyen verticalmente y permiten una lectura sencilla.
+- El enlace de Facebook y la dirección institucional pueden ocupar más de una línea.
+- No se utiliza una tabla ni una estructura de varias columnas.
+
+**Riesgos:** bajos.
+
+**Mejoras propuestas:**
+- Mantener la lista Markdown.
+- Conservar los nombres descriptivos de los enlaces.
+- Permitir que las direcciones y enlaces largos se ajusten naturalmente al ancho disponible.
+
+### 3.10. Pie de página / Footer
+
+**Elementos encontrados en ambas versiones:**
+- Separador horizontal.
+- Párrafo HTML centrado.
+- Texto institucional, referencia a los colaboradores y enlace a la licencia.
+
+**Evaluación:**
+- En escritorio, el contenido puede mostrarse en una sola línea.
+- En móvil, el texto centrado puede distribuirse en varias líneas.
+- La longitud del texto y el enlace final pueden afectar la alineación visual, aunque no se utilizan columnas.
+- La presentación depende del comportamiento adaptable del renderizador de GitHub.
+
+**Riesgos:** bajos a medios.
+
+**Mejoras propuestas:**
+- Mantener el contenido breve.
+- Conservar el enlace a la licencia con texto descriptivo.
+- Evitar anchos fijos y estilos CSS personalizados.
+- Comprobar que el texto centrado conserve una separación visual adecuada al ocupar varias líneas.
+
 ## 4. Evaluación por tema de GitHub
 
 | Elemento | Tema claro | Tema oscuro |
