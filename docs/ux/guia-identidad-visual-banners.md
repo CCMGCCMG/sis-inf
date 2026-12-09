@@ -11,7 +11,7 @@ La guía define recomendaciones para el uso de las variantes de los banners seg�
 El repositorio dispone de dos variantes del banner institucional:
 
 | Archivo | Uso |
-|---|---|
+| --- | --- |
 | `assets/banner-claro.svg` | Tema claro de GitHub. |
 | `assets/banner-oscuro.svg` | Tema oscuro de GitHub. |
 
@@ -21,10 +21,10 @@ Ambas variantes conservan la identidad SIS-INF, pero utilizan fondos, textos y c
 
 Los colores de referencia se obtienen de los SVG existentes. No representan una paleta independiente que deba aplicarse obligatoriamente a todos los elementos del repositorio.
 
-**Variante clara**
+#### Variante clara
 
 | Elemento | Color | Código HEX |
-|---|---|---|
+| --- | --- | --- |
 | Fondo inicial | Gris muy claro | `#F6F8FA` |
 | Fondo final | Gris claro | `#EAEEF2` |
 | Texto principal | Gris oscuro | `#1F2328` |
@@ -32,10 +32,10 @@ Los colores de referencia se obtienen de los SVG existentes. No representan una 
 | Acento institucional | Azul | `#0969DA` |
 | Borde | Gris | `#D0D7DE` |
 
-**Variante oscura**
+#### Variante oscura
 
 | Elemento | Color | Código HEX |
-|---|---|---|
+| --- | --- | --- |
 | Fondo inicial | Negro azulado | `#0D1117` |
 | Fondo final | Gris azulado oscuro | `#161B22` |
 | Texto principal | Blanco azulado | `#F0F6FC` |
@@ -60,7 +60,7 @@ Para conservar la legibilidad en los temas claro y oscuro de GitHub, se deben co
 Como referencia de accesibilidad, se recomienda cumplir los criterios WCAG 2.2 nivel AA:
 
 | Elemento | Contraste mínimo |
-|---|---|
+| --- | --- |
 | Texto normal | 4.5:1 |
 | Texto grande | 3:1 |
 | Componentes gráficos e indicadores visuales relevantes | 3:1 |
@@ -141,7 +141,7 @@ El texto alternativo debe:
 Ejemplos:
 
 | Elemento | Texto alternativo recomendado |
-|---|---|
+| --- | --- |
 | Banner claro u oscuro | `SIS-INF: Ingeniería de Sistemas e Ingeniería Informática, FNI - UTO` |
 | Insignia de JavaScript | `JavaScript: 24.8%` |
 | Insignia de Python | `Python: 23.6%` |
