@@ -7,7 +7,7 @@ Este documento orienta a usuarios y colaboradores sobre dónde consultar dudas, 
 Selecciona el repositorio correspondiente al proyecto sobre el que necesitas realizar una consulta o reportar un problema.
 
 | Proyecto | Consultas relacionadas |
-|---|---|
+| --- | --- |
 | [ChuspaCalc](https://github.com/sis-inf/ChuspaCalc) | Herramientas de ingeniería, cálculos y posibles errores en las operaciones. |
 | [ChuspaDB](https://github.com/sis-inf/ChuspaDB) | Uso del gestor de bases de datos, conexiones y problemas de funcionamiento. |
 | [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Métodos numéricos, algoritmos y resultados de cálculo. |
